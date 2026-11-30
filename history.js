@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.83,
     "video_file": "podcast_ep45_20261129_080025.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "Das leise Summen der Zufriedenheit: Den inneren Reichtum entdecken",
+    "date": "2026-11-30T09:20:53.900181",
+    "duration_sec": 1212.67,
+    "duration_min": 20.21,
+    "video_file": "podcast_ep46_20261130_090912.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
