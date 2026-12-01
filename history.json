@@ -412,5 +412,14 @@
     "duration_min": 20.21,
     "video_file": "podcast_ep46_20261130_090912.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "Das leise Leuchten der Dankbarkeit: Den Wert des Gegebenen sanft erkennen",
+    "date": "2026-12-01T17:03:31.806753",
+    "duration_sec": 1225.22,
+    "duration_min": 20.42,
+    "video_file": "podcast_ep47_20261201_164455.mp4",
+    "platform": "None"
   }
 ]
