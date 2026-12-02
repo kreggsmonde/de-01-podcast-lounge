@@ -421,5 +421,14 @@
     "duration_min": 20.42,
     "video_file": "podcast_ep47_20261201_164455.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "Das leise Lauschen der Stille: Den inneren Raum für Klarheit entdecken",
+    "date": "2026-12-02T22:24:15.262394",
+    "duration_sec": 1221.74,
+    "duration_min": 20.36,
+    "video_file": "podcast_ep48_20261202_220910.mp4",
+    "platform": "None"
   }
 ]
