@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.36,
     "video_file": "podcast_ep48_20261202_220910.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "How to Stop Translating in Your Head",
+    "date": "2026-12-04T01:48:33.375296",
+    "duration_sec": 1405.13,
+    "duration_min": 23.42,
+    "video_file": "podcast_ep49_20261204_013316.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
