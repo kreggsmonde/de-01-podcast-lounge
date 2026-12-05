@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.42,
     "video_file": "podcast_ep49_20261204_013316.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "Das leise Glühen der Selbstmitgefühls: Freundschaft mit dir selbst schließen",
+    "date": "2026-12-05T08:47:18.431858",
+    "duration_sec": 1221.77,
+    "duration_min": 20.36,
+    "video_file": "podcast_ep50_20261205_083300.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
