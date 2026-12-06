@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.36,
     "video_file": "podcast_ep50_20261205_083300.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "Das leise Weben des Moments: Die Kunst, im Hier und Jetzt anzukommen und zu bleiben",
+    "date": "2026-12-06T08:33:32.220989",
+    "duration_sec": 1202.21,
+    "duration_min": 20.04,
+    "video_file": "podcast_ep51_20261206_081907.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
