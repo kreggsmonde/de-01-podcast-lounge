@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.04,
     "video_file": "podcast_ep51_20261206_081907.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "Das leise Summen der inneren Wahrheit: Deinem Bauchgefühl lauschen lernen",
+    "date": "2026-12-07T09:21:36.050163",
+    "duration_sec": 1228.82,
+    "duration_min": 20.48,
+    "video_file": "podcast_ep52_20261207_090723.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
