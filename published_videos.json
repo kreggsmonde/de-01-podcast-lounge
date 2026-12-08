@@ -466,5 +466,14 @@
     "duration_min": 20.48,
     "video_file": "podcast_ep52_20261207_090723.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "Das leise Glitzern der Neugier: Den Geist für Neues öffnen",
+    "date": "2026-12-08T11:38:23.671523",
+    "duration_sec": 1130.59,
+    "duration_min": 18.84,
+    "video_file": "podcast_ep53_20261208_112444.mp4",
+    "platform": "None"
   }
 ]
