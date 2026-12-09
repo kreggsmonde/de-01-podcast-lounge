@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.84,
     "video_file": "podcast_ep53_20261208_112444.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "Das leise Einatmen der Ruhe: Den inneren Kompass neu kalibrieren",
+    "date": "2026-12-09T12:23:48.914942",
+    "duration_sec": 1261.87,
+    "duration_min": 21.03,
+    "video_file": "podcast_ep54_20261209_120500.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
