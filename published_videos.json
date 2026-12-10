@@ -484,5 +484,14 @@
     "duration_min": 21.03,
     "video_file": "podcast_ep54_20261209_120500.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "Das leise Leuchten der Selbstermutigung: Deine innere Stimme sanft stärken",
+    "date": "2026-12-10T15:24:02.745150",
+    "duration_sec": 1157.69,
+    "duration_min": 19.29,
+    "video_file": "podcast_ep55_20261210_150613.mp4",
+    "platform": "None"
   }
 ]
