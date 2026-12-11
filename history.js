@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.29,
     "video_file": "podcast_ep55_20261210_150613.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "Das leise Flüstern der Natur: Innere Einkehr im Rhythmus der Jahreszeiten",
+    "date": "2026-12-11T16:31:08.660130",
+    "duration_sec": 1225.3,
+    "duration_min": 20.42,
+    "video_file": "podcast_ep56_20261211_161603.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
