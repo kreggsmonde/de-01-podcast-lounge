@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.42,
     "video_file": "podcast_ep56_20261211_161603.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "Das leise Glühen der Inspiration: Den Funken des Neuen sanft entfachen",
+    "date": "2026-12-12T15:20:26.115397",
+    "duration_sec": 1253.64,
+    "duration_min": 20.89,
+    "video_file": "podcast_ep57_20261212_150834.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
