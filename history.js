@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.89,
     "video_file": "podcast_ep57_20261212_150834.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "Das leise Atmen des Wandels: Sanft durch Übergänge gleiten",
+    "date": "2026-12-13T14:11:02.474535",
+    "duration_sec": 1228.1,
+    "duration_min": 20.47,
+    "video_file": "podcast_ep58_20261213_135700.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
