@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.47,
     "video_file": "podcast_ep58_20261213_135700.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "Das leise Flüstern der Erdung: Festen Stand im Hier und Jetzt finden",
+    "date": "2026-12-14T15:14:29.442009",
+    "duration_sec": 1327.87,
+    "duration_min": 22.13,
+    "video_file": "podcast_ep59_20261214_145826.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
