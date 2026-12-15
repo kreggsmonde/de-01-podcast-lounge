@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.13,
     "video_file": "podcast_ep59_20261214_145826.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "Das leise Murmeln der Möglichkeiten: Den eigenen Weg sanft erkunden",
+    "date": "2026-12-15T20:11:26.716631",
+    "duration_sec": 1265.23,
+    "duration_min": 21.09,
+    "video_file": "podcast_ep60_20261215_195311.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
