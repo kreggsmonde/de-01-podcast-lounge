@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.09,
     "video_file": "podcast_ep60_20261215_195311.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "Das leise Glühen der Selbstliebe: Dein innerer Anker im Sturm",
+    "date": "2026-12-16T12:12:04.501535",
+    "duration_sec": 1157.88,
+    "duration_min": 19.3,
+    "video_file": "podcast_ep61_20261216_115815.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
