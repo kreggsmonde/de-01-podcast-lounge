@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.3,
     "video_file": "podcast_ep61_20261216_115815.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "Das leise Summen der Dankbarkeit im Kleinen: Freude in alltäglichen Momenten entdecken",
+    "date": "2026-12-17T06:57:37.426229",
+    "duration_sec": 1209.19,
+    "duration_min": 20.15,
+    "video_file": "podcast_ep62_20261217_064312.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
