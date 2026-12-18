@@ -556,5 +556,14 @@
     "duration_min": 20.15,
     "video_file": "podcast_ep62_20261217_064312.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "Das leise Flüstern der Selbstreflexion: Den inneren Dialog liebevoll gestalten",
+    "date": "2026-12-18T06:16:58.318305",
+    "duration_sec": 1252.32,
+    "duration_min": 20.87,
+    "video_file": "podcast_ep63_20261218_055853.mp4",
+    "platform": "None"
   }
 ]
