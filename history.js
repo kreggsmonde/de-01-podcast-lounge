@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.87,
     "video_file": "podcast_ep63_20261218_055853.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "Das leise Summen der Achtsamkeit im Alltag: Kleine Inseln der Ruhe schaffen",
+    "date": "2026-12-19T05:59:06.310188",
+    "duration_sec": 1286.23,
+    "duration_min": 21.44,
+    "video_file": "podcast_ep64_20261219_054727.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
