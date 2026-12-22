@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.4,
     "video_file": "podcast_ep66_20261221_063134.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "Das leise Lauschen der Stille: Den inneren Kompass für Klarheit finden",
+    "date": "2026-12-22T07:28:35.835736",
+    "duration_sec": 1209.43,
+    "duration_min": 20.16,
+    "video_file": "podcast_ep67_20261222_070732.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
