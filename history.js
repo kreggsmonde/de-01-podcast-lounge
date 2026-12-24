@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.96,
     "video_file": "podcast_ep68_20261223_064024.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "Das leise Glühen der inneren Zufriedenheit: Die Kunst, im Unperfekten das Gute zu sehen",
+    "date": "2026-12-24T07:15:28.390017",
+    "duration_sec": 1259.97,
+    "duration_min": 21.0,
+    "video_file": "podcast_ep69_20261224_065720.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
