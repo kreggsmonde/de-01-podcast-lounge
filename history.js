@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.0,
     "video_file": "podcast_ep69_20261224_065720.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "Das leise Lächeln des Ankommens: Sanft im eigenen Leben Wurzeln schlagen",
+    "date": "2026-12-25T07:22:25.036753",
+    "duration_sec": 1276.8,
+    "duration_min": 21.28,
+    "video_file": "podcast_ep70_20261225_070816.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
