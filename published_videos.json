@@ -628,5 +628,14 @@
     "duration_min": 21.28,
     "video_file": "podcast_ep70_20261225_070816.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "Das leise Weben des Friedens: Deine innere Oase im Hier und Jetzt erschaffen",
+    "date": "2026-12-26T07:04:42.489766",
+    "duration_sec": 1253.57,
+    "duration_min": 20.89,
+    "video_file": "podcast_ep71_20261226_064929.mp4",
+    "platform": "None"
   }
 ]
